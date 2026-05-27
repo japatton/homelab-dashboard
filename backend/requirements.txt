@@ -13,5 +13,5 @@ apscheduler==3.11.2
 python-nmap==0.7.1
 python-dotenv==1.2.2
 python-gvm==24.8.0
-asyncssh==2.22.0
+asyncssh==2.23.0
 docker==7.1.0
